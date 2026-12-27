@@ -1,6 +1,6 @@
 # YOET
 
-> HuanLab Engine · Android 设备调优控制台  
+> 幻实验室（HuanLab Engine）把 Android 设备监控和调优放在同一界面。可以对照温度、CPU 负载和实际刷新率，为不同应用设置性能与后台策略。通过 Shizuku 修改设置后，控制台会重新读取系统值，方便核对哪些调整已生效、哪些需要回退。  
 > HuanLab Engine · An Android device tuning console
 
 [中文](#中文) · [English](#english)
